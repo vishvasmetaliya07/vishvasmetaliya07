@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Vishvas Metaliya, Junior AI Engineer"/>
+<img src="header.svg" width="100%" alt="Vishvas Metaliya, Junior AI Engineer"/>
 
 <a href="https://github.com/vishvasmetaliya07"><img src="https://readme-typing-svg.demolab.com/?lines=Building+real-world+AI+systems;LangChain+%7C+LangGraph+%7C+RAG;Shipping+ML+models+with+FastAPI;Computer+Vision+%7C+YOLO+%7C+CNNs&font=Fira+Code&center=true&vCenter=true&width=600&height=45&color=8B5CF6&size=22&pause=1200" alt="Typing intro"/></a>
 
@@ -16,7 +16,7 @@
 
 <p align="center"><a href="#-about-me">About</a> &nbsp;•&nbsp; <a href="#%EF%B8%8F-tech-stack">Stack</a> &nbsp;•&nbsp; <a href="#-featured-projects">Projects</a> &nbsp;•&nbsp; <a href="#-github-stats">Stats</a></p>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 
 ## 🧠 About Me
 
@@ -30,7 +30,7 @@ class Vishvas:
     exploring = "LLM-powered automation"
 ```
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 
 ## 🛠️ Tech Stack
 
@@ -47,7 +47,7 @@ class Vishvas:
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 
 ## 🚀 Featured Projects
 
@@ -112,7 +112,7 @@ Ask questions and search inside your documents.
 
 **More work:** 🛡️ SecureX (YOLO threat detection with push alerts) · 📝 Smart Resume Builder · 📉 [Bank Churn Prediction](https://github.com/vishvasmetaliya07/Bank-Churn-prediction) · 🚫 [Spam Detection](https://github.com/vishvasmetaliya07/Spam-Detection-using-AL-ML) · 🏠 [House Price Prediction](https://github.com/vishvasmetaliya07/House_Price_pridiction_using_AI-ML)
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 
 ## ⚡ Latest Activity
 
@@ -126,7 +126,7 @@ Ask questions and search inside your documents.
 - [**Mailx_Auto_Emails_Replying_System**](https://github.com/vishvasmetaliya07/Mailx_Auto_Emails_Replying_System) · Python · 2026-06-26
 <!--REPOS:END-->
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 
 ## 📊 GitHub Stats
 
@@ -139,7 +139,7 @@ Ask questions and search inside your documents.
 <img src="https://streak-stats.demolab.com/?user=vishvasmetaliya07&theme=tokyonight&hide_border=true" alt="Streak"/>
 </p>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 
 ## 🐍 Contribution Snake
 
@@ -157,6 +157,6 @@ Ask questions and search inside your documents.
 <a href="https://instagram.com/_vishvas_metaliya_07"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://github.com/vishvasmetaliya07"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 
 </div>
